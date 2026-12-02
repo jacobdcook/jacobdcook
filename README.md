@@ -43,7 +43,7 @@ ATT&amp;CK-mapped Wazuh and Sysmon rules that alert on ransomware's warning sign
 
 <p><a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><img src="assets/trailcam/stryker.webp" align="left" width="330" alt="Dusk trail-camera style image of a black bear sniffing the latched door of a steel food locker, for the Stryker / Intune detection pack." /></a>
 <a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><b>Stryker / Intune detection pack</b></a><br>
-<i>Why a bear: it is caught at the locked food locker, the way these rules catch Intune admin access being abused to wipe devices.</i><br>
+<i>Why a bear: caught at the locker, the way these rules catch Intune admin abuse.</i><br>
 Detection-as-code for Intune admin abuse: 6 Sigma rules mapped to MITRE ATT&amp;CK, Sentinel KQL and response playbooks, modeled on the March 2026 Stryker attack.<br>
 <b>Look-alike:</b> routine admin wipes. Checked against each admin's usual pattern, it caught 20 of 20 bad wipes and stayed quiet on 80 of 80 routine ones (lab, synthetic data).<br clear="left" /></p>
 

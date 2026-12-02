@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/GghGKaZ8JeHJx0apQC/giphy.gif" width="200" alt="" />
+  <img src="assets/header/coder-at-desk.gif" width="200" alt="" />
 </p>
 
 <h1 align="center">Jacob Cook</h1>
@@ -33,23 +33,30 @@ My personal projects cover Python APIs, identity detections, security automation
 
 **BS Computer Science, Sacramento State. MS Cybersecurity and Information Assurance, WGU, completed 2026.** Based in Sacramento and interested in software engineering for internal tools, backend development, security automation, and identity-focused roles.
 
-## What I build
+## Start here: detection engineering
 
-| Claim | Evidence |
-| --- | --- |
-| **Detection-as-code** — Sigma rules mapped to MITRE ATT&CK, modeled on real incidents | [Stryker / Intune Detection Pack](https://github.com/jacobdcook/stryker-intune-detection-pack) |
-| **SIEM deployment & tuning** — Wazuh stack with documented alert triage and rule IDs | [Blue Team SOC Monitoring Lab](https://github.com/jacobdcook/blue-team-soc-monitoring-lab) |
-| **Identity attack detection** — MFA fatigue, impossible travel, CloudTrail scenarios | [Okta Detection Engine](https://github.com/jacobdcook/okta-detection-engine) · [AWS Identity Detection Lab](https://github.com/jacobdcook/aws-identity-detection-lab) |
-| **SOAR automation** — alert ingestion driving automated response playbooks | [SOAR-lite IR Orchestrator](https://github.com/jacobdcook/soar-incident-orchestrator) |
-| **Cloud misconfiguration auditing** — Terraform static analysis + live Azure checks | [Cloud Security Auditor](https://github.com/jacobdcook/cloud-security-auditor) · [Azure Hardening Lab](https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab) |
-| **Local voice & dev productivity** — push-to-talk input + spoken CLI output, no cloud TTS | [Voxflow](https://github.com/jacobdcook/voxflow) · [Murmur](https://github.com/jacobdcook/murmur) |
-| **Desktop product shipping** — cross-platform beta builds with private source | [CareerHound releases](https://github.com/jacobdcook/careerhound-releases) |
+<p><a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><img src="assets/trailcam/wazuh.webp" align="left" width="330" alt="Night trail-camera style image of a raccoon prying at a closed cooler, for the Wazuh ransomware early-warning pack." /></a>
+<a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><b>Wazuh ransomware early-warning pack</b></a><br>
+ATT&amp;CK-mapped Wazuh and Sysmon rules that alert on ransomware's warning signs, like shadow-copy deletion, before the whole fleet is locked. 12 rules, 59 passing tests, synthetic lab data.<br>
+<b>Harmless look-alike:</b> backup software that legitimately prunes shadow copies.<br clear="left" /></p>
 
-**How I approach the work:**
+<p><a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><img src="assets/trailcam/stryker.webp" align="left" width="330" alt="Night trail-camera style image of a black bear clawing at the door of a metal food locker, for the Stryker / Intune detection pack." /></a>
+<a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><b>Stryker / Intune detection pack</b></a><br>
+Detection-as-code for Intune admin abuse: 6 Sigma rules mapped to MITRE ATT&amp;CK, Sentinel KQL and response playbooks, modeled on the March 2026 Stryker attack.<br>
+<b>Look-alike:</b> routine admin wipes. Checked against each admin's usual pattern, it caught 20 of 20 bad wipes and stayed quiet on 80 of 80 routine ones (lab, synthetic data).<br clear="left" /></p>
 
-- A detection without documented false positives is just future noise.
-- Keep changes in version control and check behavior with repeatable tests.
-- Automate repeated steps and make failures visible to the person responsible.
+<p><a href="https://github.com/jacobdcook/ad-attack-lab"><img src="assets/trailcam/adlab.webp" align="left" width="330" alt="Night trail-camera style image of a coyote following a scent trail with its nose down, for the Active Directory attack lab." /></a>
+<a href="https://github.com/jacobdcook/ad-attack-lab"><b>Active Directory attack lab</b></a><br>
+A deliberately vulnerable Active Directory domain I attack end to end (BloodHound, Kerberoasting, DCSync), with a detection for each step.<br>
+<b>Look-alike:</b> real domain controllers copy the directory too, so the DCSync alert allowlists the lab's own DC.<br clear="left" /></p>
+
+<sub>All three are home-lab projects on lab or synthetic data, separate from any employer systems.</sub>
+
+## How I work: setting the cameras
+
+- **A detection without documented false positives is just future noise.** In the Intune pack's lab test, the plain wipe rule fired on all 100 synthetic events, routine wipes included; checking each admin's usual pattern is what cut it down to the real ones.
+- **Keep changes in version control and check behavior with repeatable tests.** In lab testing, a PowerShell variant slipped past the ransomware pack's shadow-copy rule, so I added synthetic samples, widened the rule and wrote a regression test for it.
+- **Automate repeated steps and make failures visible to the person responsible.** This page's Recently shipped list and stats card rebuild every day through a GitHub Actions workflow; if the main GitHub API calls fail, the stats script exits with an error, so the run fails visibly and the last good card stays up instead of an error card.
 
 ## Recently shipped
 
@@ -62,6 +69,37 @@ My personal projects cover Python APIs, identity detections, security automation
 <!-- RECENT-WORK:END -->
 
 <sub>Auto-updated daily by [a GitHub Actions workflow](.github/workflows/update-stats.yml) — the same detection-as-code habit, applied to this page.</sub>
+
+## More cameras: detection & response
+
+- **[Blue Team SOC Monitoring Lab](https://github.com/jacobdcook/blue-team-soc-monitoring-lab)**<br>Wazuh SIEM in Docker: Linux log ingestion, brute-force detection, and documented alert triage with rule IDs.
+- **[SOAR-lite IR Orchestrator](https://github.com/jacobdcook/soar-incident-orchestrator)**<br>Lightweight SOAR that ingests SIEM alerts and runs automated response playbooks for common threats.
+- **[Network Behavior Analyzer](https://github.com/jacobdcook/network-behavior-analyzer)**<br>Detects C2 beaconing and data exfiltration from network behavior, with LLM-assisted summaries.
+- **[Phishing Analysis Lab](https://github.com/jacobdcook/Phishing-Analysis-Lab)**<br>End-to-end phishing triage: header inspection, link extraction, VirusTotal enrichment, analyst reports.
+- **[AI Log Auditor](https://github.com/jacobdcook/ai-log-auditor)**<br>Log-analysis pipeline with automated PDF reporting and LLM-assisted triage summaries.
+- **[Vulnerability Prioritizer](https://github.com/jacobdcook/vuln-prioritizer)**<br>Ranks vulnerability findings by real-world risk: CISA KEV, EPSS and asset context, not CVSS alone.
+- **[GPU Hash-Cracking Lab](https://github.com/jacobdcook/gpu-hash-cracking)**<br>Password cracking on an RTX 4090 with matching blue-team detections, synthetic data.
+- **[Security+ Learning Lab](https://github.com/jacobdcook/security-plus-labs)** · **[TCM SOC 101 Notes](https://github.com/jacobdcook/tcm-soc-101-lab-notes)**<br>Hands-on labs and course notes.
+
+## More cameras: identity & cloud
+
+- **[Okta Detection Engine](https://github.com/jacobdcook/okta-detection-engine)**<br>Python detections for identity attacks: MFA fatigue, impossible travel, and more.
+- **[AWS Identity Detection Lab](https://github.com/jacobdcook/aws-identity-detection-lab)**<br>Detection scenarios on synthetic AWS CloudTrail events, with pytest-backed detection logic.
+- **[Cloud Security Auditor](https://github.com/jacobdcook/cloud-security-auditor)**<br>Finds risky settings in Terraform files (static analysis) and in live Azure resources, with suggested fixes.
+- **[Azure Cloud Hardening Lab](https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab)**<br>Hardened, secure Azure infrastructure deployed with Terraform.
+
+## Off the trail: AI & desktop tools
+
+- **[G3-GPT Document Retrieval](https://github.com/jacobdcook/G3-GPT)**<br>RAG platform with Azure SSO and role-based access control for enterprise document retrieval.
+- **[Synapse AI Chat](https://github.com/jacobdcook/synapse)**<br>Multi-model desktop chat client for local Ollama models.
+- **[Voxflow](https://github.com/jacobdcook/voxflow)**<br>Hold a key, speak, release: local, cross-platform, open-source push-to-talk dictation.
+- **[Murmur](https://github.com/jacobdcook/murmur)**<br>Local streaming Kokoro text-to-speech for Claude Code (no cloud TTS), with music ducking, tray controls, hold-to-pause hotkeys and sentence-level playback.
+- **[Whisper Transcribe](https://github.com/jacobdcook/whisper-transcribe)**<br>Local faster-whisper + CUDA transcription.
+- **[Claude Code Skills](https://github.com/jacobdcook/claude-skills)**<br>Reusable Claude Code skill packs.
+
+## Products (beta)
+
+**[CareerHound](https://github.com/jacobdcook/careerhound-releases)**: desktop career workflow app with LinkedIn export import, draft review and a manual-send queue. Source is private during beta; public Windows, macOS and Linux builds live in [careerhound-releases](https://github.com/jacobdcook/careerhound-releases).
 
 ## Tech & tooling
 
@@ -91,64 +129,16 @@ My personal projects cover Python APIs, identity detections, security automation
   <img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## Detection engineering & blue team
-
-**Featured — [Stryker / Intune Detection Pack](https://github.com/jacobdcook/stryker-intune-detection-pack)** — Detection-as-code for Intune MDM abuse, modeled on the 2026 Stryker/Handala attack: Sigma rules, KV-store enrichment, and response playbooks mapped to MITRE ATT&CK.
-
-<table><tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/blue-team-soc-monitoring-lab"><b>Blue Team SOC Monitoring Lab</b></a><br><br><a href="https://github.com/jacobdcook/blue-team-soc-monitoring-lab"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/blue-team.png" width="300" /></a><br>Wazuh SIEM stack (Docker) with Linux log ingestion, brute-force detection, and documented alert triage + rule IDs<br><a href="https://github.com/jacobdcook/blue-team-soc-monitoring-lab">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/soar-incident-orchestrator"><b>SOAR-lite — IR Orchestrator</b></a><br><br><a href="https://github.com/jacobdcook/soar-incident-orchestrator"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/soar-incident-orchestrator.png" width="300" /></a><br>Lightweight SOAR that ingests SIEM alerts and runs automated response playbooks for common threats<br><a href="https://github.com/jacobdcook/soar-incident-orchestrator">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/network-behavior-analyzer"><b>Network Behavior Analyzer</b></a><br><br><a href="https://github.com/jacobdcook/network-behavior-analyzer"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/network-behavior-analyzer.png" width="300" /></a><br>Detects C2 beaconing and data exfiltration through network behavioral analysis (LLM-assisted summaries)<br><a href="https://github.com/jacobdcook/network-behavior-analyzer">Project Link</a></td>
-</tr></table>
-
-More detection work:
-
-- **[Okta Detection Engine](https://github.com/jacobdcook/okta-detection-engine)** — Python detections for identity attacks: MFA fatigue, impossible travel, and more.
-- **[Phishing Analysis Lab](https://github.com/jacobdcook/Phishing-Analysis-Lab)** — End-to-end phishing triage: header inspection, link extraction, VirusTotal enrichment, analyst reports.
-- **[AWS Identity Detection Lab](https://github.com/jacobdcook/aws-identity-detection-lab)** — CloudTrail-style detection scenarios with pytest-backed detection logic.
-- **[Security+ Learning Lab](https://github.com/jacobdcook/security-plus-labs)** · **[TCM SOC 101 Notes](https://github.com/jacobdcook/tcm-soc-101-lab-notes)** — Hands-on labs and course notes.
-
-## Cloud & infrastructure security
-
-<table><tr>
-<td align="center" valign="top" width="50%"><a href="https://github.com/jacobdcook/cloud-security-auditor"><b>Cloud Infrastructure Security Auditor</b></a><br><br><a href="https://github.com/jacobdcook/cloud-security-auditor"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/cloud-security-auditor.png" width="300" /></a><br>Static analysis + live Azure auditing for Terraform and cloud misconfigurations, with a remediation-oriented workflow<br><a href="https://github.com/jacobdcook/cloud-security-auditor">Project Link</a></td>
-<td align="center" valign="top" width="50%"><a href="https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab"><b>Azure Cloud Hardening Lab</b></a><br><br><a href="https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/azure-lab.png" width="300" /></a><br>Hardened, secure Azure infrastructure deployed with Terraform<br><a href="https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab">Project Link</a></td>
-</tr></table>
-
-## AI & security tooling
-
-Where I lean on LLMs as a force-multiplier for security and productivity work:
-
-<table><tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/G3-GPT"><b>G3-GPT — Document Retrieval</b></a><br><br><a href="https://github.com/jacobdcook/G3-GPT"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/g3-gpt.png" width="300" /></a><br>RAG platform with Azure SSO and role-based access control for enterprise document retrieval<br><a href="https://github.com/jacobdcook/G3-GPT">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/ai-log-auditor"><b>AI Log Auditor</b></a><br><br><a href="https://github.com/jacobdcook/ai-log-auditor"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/ai-log-auditor.png" width="300" /></a><br>Log-analysis pipeline with automated PDF reporting and LLM-assisted triage summaries<br><a href="https://github.com/jacobdcook/ai-log-auditor">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/synapse"><b>Synapse AI Chat</b></a><br><br><a href="https://github.com/jacobdcook/synapse"><img src="https://raw.githubusercontent.com/jacobdcook/jacobdcook/main/assets/synapse.png" width="300" /></a><br>Multi-model desktop chat client for local Ollama models<br><a href="https://github.com/jacobdcook/synapse">Project Link</a></td>
-</tr></table>
-
-Also: **[Whisper Transcribe](https://github.com/jacobdcook/whisper-transcribe)** (local faster-whisper + CUDA transcription) · **[Claude Code Skills](https://github.com/jacobdcook/claude-skills)** (reusable Claude Code skill packs).
-
-<table><tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/voxflow"><b>Voxflow</b></a><br><br><a href="https://github.com/jacobdcook/voxflow"><img src="https://img.shields.io/badge/Voxflow-Voice_Input-10A37F?style=for-the-badge&logo=microphone&logoColor=white" /></a><br>Hold a key, speak, release. Local, cross-platform push-to-talk dictation (open-source Wispr Flow alternative)<br><a href="https://github.com/jacobdcook/voxflow">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/murmur"><b>Murmur</b></a><br><br><a href="https://github.com/jacobdcook/murmur"><img src="https://img.shields.io/badge/Murmur-Claude_Code_TTS-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" /></a><br>Streaming Kokoro TTS for Claude Code: music ducking, tray controls, hold-to-pause hotkeys, sentence-level playback<br><a href="https://github.com/jacobdcook/murmur">Project Link</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/jacobdcook/claude-skills"><b>Claude Code Skills</b></a><br><br><a href="https://github.com/jacobdcook/claude-skills"><img src="https://img.shields.io/badge/Claude-Skills-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" /></a><br>Reusable skill packs for session memory, wrap-up, and multi-system agent workflows<br><a href="https://github.com/jacobdcook/claude-skills">Project Link</a></td>
-</tr></table>
-
-## Products (beta)
-
-**[CareerHound](https://github.com/jacobdcook/careerhound-releases)** — desktop career workflow app (LinkedIn export import, draft review, manual-send queue). Source is private during beta; public Windows/macOS/Linux builds live in [careerhound-releases](https://github.com/jacobdcook/careerhound-releases).
-
 ## Education & certifications
 
-| Credential | Issuer | When |
-| --- | --- | --- |
-| **M.S. Cybersecurity & Information Assurance** | Western Governors University | Completed 2026 |
-| **B.S. Computer Science** | California State University, Sacramento | Completed |
-| **SecurityX (CAS-005)** | CompTIA | 2026 |
-| **PenTest+ (PT0-003)** | CompTIA | 2026 |
-| **CySA+ (CS0-003)** | CompTIA | Feb 2026 |
-| **Security+ (SY0-701)** | CompTIA | Jan 2026 |
-| **CSIE** (Secure Infrastructure Expert) | CompTIA | Stackable credential |
-| **CSAP** (Security Analytics Professional) | CompTIA | Stackable credential (Security+ · CySA+) |
+- **M.S. Cybersecurity & Information Assurance** · Western Governors University · Completed 2026
+- **B.S. Computer Science** · California State University, Sacramento · Completed
+- **SecurityX (CAS-005)** · CompTIA · 2026
+- **PenTest+ (PT0-003)** · CompTIA · 2026
+- **CySA+ (CS0-003)** · CompTIA · Feb 2026
+- **Security+ (SY0-701)** · CompTIA · Jan 2026
+- **CSIE** (Secure Infrastructure Expert) · CompTIA · Stackable credential
+- **CSAP** (Security Analytics Professional) · CompTIA · Stackable credential (Security+ · CySA+)
 
 ## GitHub stats
 
@@ -161,4 +151,6 @@ Also: **[Whisper Transcribe](https://github.com/jacobdcook/whisper-transcribe)**
   <a href="https://www.linkedin.com/in/jcook-dev">LinkedIn</a> ·
   <a href="https://jacobdcook.com">Portfolio</a> ·
   <a href="https://www.jacobdcook.com/resume.pdf">Resume</a>
+  <br>
+  <sub>Illustrations generated locally on my own GPU.</sub>
 </p>

@@ -38,6 +38,10 @@ ALLOW_REPOS = {
     f"{USER}/voxflow",
     f"{USER}/claude-skills",
     f"{USER}/careerhound-releases",
+    f"{USER}/wazuh-ransomware-early-warning",
+    f"{USER}/ad-attack-lab",
+    f"{USER}/vuln-prioritizer",
+    f"{USER}/gpu-hash-cracking",
 }
 # Distribution-only repos ship releases without changing their source tree.
 RELEASE_REPOS = {f"{USER}/careerhound-releases"}

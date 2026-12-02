@@ -99,11 +99,15 @@ def render(rows):
     parts = [
         f'<svg width="450" height="{height}" viewBox="0 0 450 {height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jacob Cook\'s GitHub stats">',
         "<style>"
-        ".title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }"
-        ".stat-label, .stat-value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }"
-        ".icon { fill: #4c71f2 }"
+        ".title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #dbe9df }"
+        ".stat-label, .stat-value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9bdb1 }"
+        ".icon { fill: #8fd3b0 }"
+        ".card { fill: #0b120f; stroke: #2c3b34 }"
+        # light card for viewers whose system/GitHub theme is light; dark stays the default
+        "@media (prefers-color-scheme: light) { .title { fill: #1d2b24 } .stat-label, .stat-value { fill: #45544c }"
+        " .icon { fill: #2f7a55 } .card { fill: #f6f8f6; stroke: #d0d7de } }"
         "</style>",
-        f'<rect x="0.5" y="0.5" width="449" height="{height - 1}" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>',
+        f'<rect class="card" x="0.5" y="0.5" width="449" height="{height - 1}" rx="4.5" fill="#0b120f" stroke="#2c3b34"/>',
         '<text x="25" y="33" class="title">Jacob Cook\'s GitHub Stats</text>',
     ]
     y = 58

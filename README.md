@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/GghGKaZ8JeHJx0apQC/giphy.gif" width="200" alt="" />
+  <img src="assets/header/coder-at-desk.gif" width="200" alt="" />
 </p>
 
 <h1 align="center">Jacob Cook</h1>

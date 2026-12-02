@@ -62,10 +62,10 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 
 <!-- RECENT-WORK:START -->
 - **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/2387fa483069f4c1331bb0c917eb5047465974b3)** — Add Rejetto HFS CVE-2026-61500 forged-cookie and relay detections · *Dec 1, 2026*
-- **[aws-identity-detection-lab](https://github.com/jacobdcook/aws-identity-detection-lab/commit/d65dfeacdf2426189335f3bb44acdb89fc630b5c)** — Add secrets harvesting detection (T1555.006) with denied-recon context · *Nov 21, 2026*
-- **[stryker-intune-detection-pack](https://github.com/jacobdcook/stryker-intune-detection-pack/commit/cd571d44fa28f5585d4641c7ae2f2b967d795a7d)** — Match Stryker statement wording in README · *Oct 3, 2026*
-- **[aws-identity-detection-lab](https://github.com/jacobdcook/aws-identity-detection-lab/commit/8945aee48e37a8e29d9c6215121d28e777e128a0)** — Genericize detection framing line in README · *Oct 3, 2026*
-- **[stryker-intune-detection-pack](https://github.com/jacobdcook/stryker-intune-detection-pack/commit/2b210c6cb4db7137b3793efcdd39cf891e93dcdb)** — Frame Stryker figures as attacker claims and add citations · *Oct 3, 2026*
+- **[vuln-prioritizer](https://github.com/jacobdcook/vuln-prioritizer/commit/25a5f59b791b7cff462aa21e02a150aab5ea03b9)** — Show CISA required action and due date for KEV findings · *Nov 30, 2026*
+- **[vuln-prioritizer](https://github.com/jacobdcook/vuln-prioritizer/commit/e4ffbc8150ab4d28938671c529e91d7856576c9b)** — Name the missing file or CSV column in error messages · *Nov 30, 2026*
+- **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/4d53acf24b9fa5fb39109481243d4a08fd69fd71)** — Map stock powershell group in test engine · *Nov 30, 2026*
+- **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/4f616feb35fe03be559b3766109816d50d6cbfc9)** — Chain rule 100122 from stock 91802; windows_powershell group does not exist in Wazuh 4.12 · *Nov 30, 2026*
 <!-- RECENT-WORK:END -->
 
 <sub>Auto-updated daily by [a GitHub Actions workflow](.github/workflows/update-stats.yml) — the same detection-as-code habit, applied to this page.</sub>

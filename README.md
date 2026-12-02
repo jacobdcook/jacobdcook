@@ -52,7 +52,7 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 
 <sub>All three are home-lab projects on lab or synthetic data, separate from any employer systems.</sub>
 
-## How I work: setting the cameras
+## How I work
 
 - **A detection without documented false positives is just future noise.** In the Intune pack's lab test, the plain wipe rule fired on all 100 synthetic events, routine wipes included; checking each admin's usual pattern is what cut it down to the real ones.
 - **Keep changes in version control and check behavior with repeatable tests.** In lab testing, a PowerShell variant slipped past the ransomware pack's shadow-copy rule, so I added synthetic samples, widened the rule and wrote a regression test for it.
@@ -70,7 +70,7 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 
 <sub>Auto-updated daily by [a GitHub Actions workflow](.github/workflows/update-stats.yml) — the same detection-as-code habit, applied to this page.</sub>
 
-## More cameras: detection & response
+## Detection & response
 
 - **[Blue Team SOC Monitoring Lab](https://github.com/jacobdcook/blue-team-soc-monitoring-lab)**<br>Wazuh SIEM in Docker: Linux log ingestion, brute-force detection, and documented alert triage with rule IDs.
 - **[SOAR-lite IR Orchestrator](https://github.com/jacobdcook/soar-incident-orchestrator)**<br>Lightweight SOAR that ingests SIEM alerts and runs automated response playbooks for common threats.
@@ -81,14 +81,14 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 - **[GPU Hash-Cracking Lab](https://github.com/jacobdcook/gpu-hash-cracking)**<br>Password cracking on an RTX 4090 with matching blue-team detections, synthetic data.
 - **[Security+ Learning Lab](https://github.com/jacobdcook/security-plus-labs)** · **[TCM SOC 101 Notes](https://github.com/jacobdcook/tcm-soc-101-lab-notes)**<br>Hands-on labs and course notes.
 
-## More cameras: identity & cloud
+## Identity & cloud
 
 - **[Okta Detection Engine](https://github.com/jacobdcook/okta-detection-engine)**<br>Python detections for identity attacks: MFA fatigue, impossible travel, and more.
 - **[AWS Identity Detection Lab](https://github.com/jacobdcook/aws-identity-detection-lab)**<br>Detection scenarios on synthetic AWS CloudTrail events, with pytest-backed detection logic.
 - **[Cloud Security Auditor](https://github.com/jacobdcook/cloud-security-auditor)**<br>Finds risky settings in Terraform files (static analysis) and in live Azure resources, with suggested fixes.
 - **[Azure Cloud Hardening Lab](https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab)**<br>Hardened, secure Azure infrastructure deployed with Terraform.
 
-## Off the trail: AI & desktop tools
+## AI & desktop tools
 
 - **[G3-GPT Document Retrieval](https://github.com/jacobdcook/G3-GPT)**<br>RAG platform with Azure SSO and role-based access control for enterprise document retrieval.
 - **[Synapse AI Chat](https://github.com/jacobdcook/synapse)**<br>Multi-model desktop chat client for local Ollama models.

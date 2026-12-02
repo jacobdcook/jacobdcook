@@ -20,7 +20,11 @@ MAX_PER_REPO = 2
 REPOS_PER_PAGE = 100
 # Unattended daily bot: only repos on this list can ever appear in the README.
 ALLOW_REPOS = {
+    f"{USER}/wazuh-ransomware-early-warning",
     f"{USER}/stryker-intune-detection-pack",
+    f"{USER}/ad-attack-lab",
+    f"{USER}/vuln-prioritizer",
+    f"{USER}/gpu-hash-cracking",
     f"{USER}/blue-team-soc-monitoring-lab",
     f"{USER}/soar-incident-orchestrator",
     f"{USER}/network-behavior-analyzer",

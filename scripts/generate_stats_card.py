@@ -99,11 +99,12 @@ def render(rows):
     parts = [
         f'<svg width="450" height="{height}" viewBox="0 0 450 {height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jacob Cook\'s GitHub stats">',
         "<style>"
-        ".title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }"
-        ".stat-label, .stat-value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }"
-        ".icon { fill: #4c71f2 }"
+        # field-guide palette: cream paper, redwood title, ink text, fern icons (matches the README plates)
+        ".title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #7a3b1f }"
+        ".stat-label, .stat-value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #3b3127 }"
+        ".icon { fill: #4f6b3a }"
         "</style>",
-        f'<rect x="0.5" y="0.5" width="449" height="{height - 1}" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>',
+        f'<rect x="0.5" y="0.5" width="449" height="{height - 1}" rx="4.5" fill="#fbf0de" stroke="#c9ae84"/>',
         '<text x="25" y="33" class="title">Jacob Cook\'s GitHub Stats</text>',
     ]
     y = 58

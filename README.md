@@ -35,17 +35,17 @@ My personal projects cover Python APIs, identity detections, security automation
 
 ## Start here: detection engineering
 
-<p><a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><img src="assets/trailcam/wazuh.webp" align="left" width="330" alt="Night trail-camera style image of a raccoon prying at a closed cooler, for the Wazuh ransomware early-warning pack." /></a>
+<p><a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><img src="assets/trailcam/wazuh.webp" align="left" width="330" alt="Dusk trail-camera style image of a raccoon testing the latch of a closed cooler, for the Wazuh ransomware early-warning pack." /></a>
 <a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><b>Wazuh ransomware early-warning pack</b></a><br>
 ATT&amp;CK-mapped Wazuh and Sysmon rules that alert on ransomware's warning signs, like shadow-copy deletion, before the whole fleet is locked. 12 rules, 59 passing tests, synthetic lab data.<br>
 <b>Harmless look-alike:</b> backup software that legitimately prunes shadow copies.<br clear="left" /></p>
 
-<p><a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><img src="assets/trailcam/stryker.webp" align="left" width="330" alt="Night trail-camera style image of a black bear clawing at the door of a metal food locker, for the Stryker / Intune detection pack." /></a>
+<p><a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><img src="assets/trailcam/stryker.webp" align="left" width="330" alt="Dusk trail-camera style image of a black bear sniffing the latched door of a steel food locker, for the Stryker / Intune detection pack." /></a>
 <a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><b>Stryker / Intune detection pack</b></a><br>
 Detection-as-code for Intune admin abuse: 6 Sigma rules mapped to MITRE ATT&amp;CK, Sentinel KQL and response playbooks, modeled on the March 2026 Stryker attack.<br>
 <b>Look-alike:</b> routine admin wipes. Checked against each admin's usual pattern, it caught 20 of 20 bad wipes and stayed quiet on 80 of 80 routine ones (lab, synthetic data).<br clear="left" /></p>
 
-<p><a href="https://github.com/jacobdcook/ad-attack-lab"><img src="assets/trailcam/adlab.webp" align="left" width="330" alt="Night trail-camera style image of a coyote following a scent trail with its nose down, for the Active Directory attack lab." /></a>
+<p><a href="https://github.com/jacobdcook/ad-attack-lab"><img src="assets/trailcam/adlab.webp" align="left" width="330" alt="Dusk trail-camera style image of a coyote following a scent trail with its nose down, for the Active Directory attack lab." /></a>
 <a href="https://github.com/jacobdcook/ad-attack-lab"><b>Active Directory attack lab</b></a><br>
 A deliberately vulnerable Active Directory domain I attack end to end (BloodHound, Kerberoasting, DCSync), with a detection for each step.<br>
 <b>Look-alike:</b> real domain controllers copy the directory too, so the DCSync alert allowlists the lab's own DC.<br clear="left" /></p>

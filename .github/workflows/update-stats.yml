@@ -9,6 +9,12 @@ on:
     - cron: "0 0 * * *"   # daily at midnight UTC
   workflow_dispatch:
 
+# One run at a time; a run that starts later checks out the newest main, so overlapping
+# pushes no longer make the bot's push fail with "rejected (fetch first)".
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
@@ -17,6 +23,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Verify public recent-work feed
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
@@ -40,4 +48,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/github-stats.svg README.md
-          git diff --staged --quiet || (git commit -m "Update GitHub stats card" && git push)
+          git diff --staged --quiet || (git commit -m "Update GitHub stats card" && git pull --rebase origin main && git push)

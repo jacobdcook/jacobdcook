@@ -37,16 +37,19 @@ My personal projects cover Python APIs, identity detections, security automation
 
 <p><a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><img src="assets/trailcam/wazuh.webp" align="left" width="330" alt="Dusk trail-camera style image of a raccoon testing the latch of a closed cooler, for the Wazuh ransomware early-warning pack." /></a>
 <a href="https://github.com/jacobdcook/wazuh-ransomware-early-warning"><b>Wazuh ransomware early-warning pack</b></a><br>
+<i>Why a raccoon: it is caught testing the latch before the lid opens, the way these rules catch ransomware's first moves before anything is locked.</i><br>
 ATT&amp;CK-mapped Wazuh and Sysmon rules that alert on ransomware's warning signs, like shadow-copy deletion, before the whole fleet is locked. 12 rules, 59 passing tests, synthetic lab data.<br>
 <b>Harmless look-alike:</b> backup software that legitimately prunes shadow copies.<br clear="left" /></p>
 
 <p><a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><img src="assets/trailcam/stryker.webp" align="left" width="330" alt="Dusk trail-camera style image of a black bear sniffing the latched door of a steel food locker, for the Stryker / Intune detection pack." /></a>
 <a href="https://github.com/jacobdcook/stryker-intune-detection-pack"><b>Stryker / Intune detection pack</b></a><br>
+<i>Why a bear: it is caught at the locked food locker, the way these rules catch Intune admin access being abused to wipe devices.</i><br>
 Detection-as-code for Intune admin abuse: 6 Sigma rules mapped to MITRE ATT&amp;CK, Sentinel KQL and response playbooks, modeled on the March 2026 Stryker attack.<br>
 <b>Look-alike:</b> routine admin wipes. Checked against each admin's usual pattern, it caught 20 of 20 bad wipes and stayed quiet on 80 of 80 routine ones (lab, synthetic data).<br clear="left" /></p>
 
 <p><a href="https://github.com/jacobdcook/ad-attack-lab"><img src="assets/trailcam/adlab.webp" align="left" width="330" alt="Dusk trail-camera style image of a coyote following a scent trail with its nose down, for the Active Directory attack lab." /></a>
 <a href="https://github.com/jacobdcook/ad-attack-lab"><b>Active Directory attack lab</b></a><br>
+<i>Why a coyote: it follows the scent trail one step at a time, the way an attacker follows a BloodHound path to domain admin. Each step has a detection.</i><br>
 A deliberately vulnerable Active Directory domain I attack end to end (BloodHound, Kerberoasting, DCSync), with a detection for each step.<br>
 <b>Look-alike:</b> real domain controllers copy the directory too, so the DCSync alert allowlists the lab's own DC.<br clear="left" /></p>
 

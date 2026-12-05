@@ -64,11 +64,11 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 ## Recently shipped
 
 <!-- RECENT-WORK:START -->
+- **[voxflow](https://github.com/jacobdcook/voxflow/commit/d754325dc967dbc4b1bc2ca1da3d96412e392139)** — Live typing, history window, OOM fallback; fix desktop freeze on hold · *Dec 5, 2026*
+- **[vuln-prioritizer](https://github.com/jacobdcook/vuln-prioritizer/commit/14648ab6175e92023180b418308c9f915e4678bc)** — Read Trivy JSON reports directly with --trivy · *Dec 4, 2026*
 - **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/2387fa483069f4c1331bb0c917eb5047465974b3)** — Add Rejetto HFS CVE-2026-61500 forged-cookie and relay detections · *Dec 1, 2026*
 - **[vuln-prioritizer](https://github.com/jacobdcook/vuln-prioritizer/commit/25a5f59b791b7cff462aa21e02a150aab5ea03b9)** — Show CISA required action and due date for KEV findings · *Nov 30, 2026*
-- **[vuln-prioritizer](https://github.com/jacobdcook/vuln-prioritizer/commit/e4ffbc8150ab4d28938671c529e91d7856576c9b)** — Name the missing file or CSV column in error messages · *Nov 30, 2026*
 - **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/4d53acf24b9fa5fb39109481243d4a08fd69fd71)** — Map stock powershell group in test engine · *Nov 30, 2026*
-- **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/4f616feb35fe03be559b3766109816d50d6cbfc9)** — Chain rule 100122 from stock 91802; windows_powershell group does not exist in Wazuh 4.12 · *Nov 30, 2026*
 <!-- RECENT-WORK:END -->
 
 <sub>Auto-updated daily by [a GitHub Actions workflow](.github/workflows/update-stats.yml) — the same detection-as-code habit, applied to this page.</sub>

@@ -64,11 +64,11 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 ## Recently shipped
 
 <!-- RECENT-WORK:START -->
+- **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/5c12b3878a6733ef66349a5c3c145202c2425d5c)** — Add TeamCity agent impersonation detections for CVE-2026-136858 · *Dec 15, 2026*
 - **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/c2680ac395e0fdc6aca60e1915fbe6284aecdea9)** — Add NemesIIS (CVE-2026-142748) IIS rules 100123-100126 and .sorry extension · *Dec 13, 2026*
 - **[voxflow](https://github.com/jacobdcook/voxflow/commit/43f6a639695e5140fb2d2a92f2a98ca4cd33f69d)** — freeze-sim: terminal dictation sim (gnome-terminal raw byte log) · *Dec 9, 2026*
 - **[Azure-Cloud-Hardening-Lab](https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab/commit/5215971a73003d3fe6b3237b10a2be6f351f9629)** — Add rogue Entra device detections for device-code phishing · *Dec 8, 2026*
 - **[Azure-Cloud-Hardening-Lab](https://github.com/jacobdcook/Azure-Cloud-Hardening-Lab/commit/9757608b3364bfebc4e9d7b3a631acd82005a492)** — Add Azure APIM admin-plane abuse detections for CVE-2026-139934 · *Dec 6, 2026*
-- **[voxflow](https://github.com/jacobdcook/voxflow/commit/d754325dc967dbc4b1bc2ca1da3d96412e392139)** — Live typing, history window, OOM fallback; fix desktop freeze on hold · *Dec 5, 2026*
 <!-- RECENT-WORK:END -->
 
 <sub>Auto-updated daily by [a GitHub Actions workflow](.github/workflows/update-stats.yml) — the same detection-as-code habit, applied to this page.</sub>

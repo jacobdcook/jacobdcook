@@ -64,9 +64,9 @@ A deliberately vulnerable Active Directory domain I attack end to end (BloodHoun
 ## Recently shipped
 
 <!-- RECENT-WORK:START -->
+- **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/b818d838974bcaa74039ac2780d49865fb2dfecc)** — Add Movable Type access log detections for CVE-2026-125615 and CVE-2026-144980 · *Dec 27, 2026*
 - **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/bc47a030be4f161f8b389be773669d2e036fb76a)** — Add Barracuda ESG mail log injection detections for CVE-2026-151754 · *Dec 22, 2026*
 - **[okta-detection-engine](https://github.com/jacobdcook/okta-detection-engine/commit/e49143d9557483b0a2c41db777db5ec6e8a3f387)** — Add PingAM reserved-username registration detections for CVE-2026-133146 · *Dec 20, 2026*
-- **[network-behavior-analyzer](https://github.com/jacobdcook/network-behavior-analyzer/commit/5c12b3878a6733ef66349a5c3c145202c2425d5c)** — Add TeamCity agent impersonation detections for CVE-2026-136858 · *Dec 15, 2026*
 - **[wazuh-ransomware-early-warning](https://github.com/jacobdcook/wazuh-ransomware-early-warning/commit/c2680ac395e0fdc6aca60e1915fbe6284aecdea9)** — Add NemesIIS (CVE-2026-142748) IIS rules 100123-100126 and .sorry extension · *Dec 13, 2026*
 - **[voxflow](https://github.com/jacobdcook/voxflow/commit/43f6a639695e5140fb2d2a92f2a98ca4cd33f69d)** — freeze-sim: terminal dictation sim (gnome-terminal raw byte log) · *Dec 9, 2026*
 <!-- RECENT-WORK:END -->
